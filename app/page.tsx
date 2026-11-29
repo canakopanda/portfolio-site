@@ -43,7 +43,7 @@ export default function Portfolio() {
       <Navigation />
       <main className="min-h-screen overflow-x-hidden">
         {/* ── Hero ── */}
-        <section className="mx-auto max-w-7xl px-6 pb-12 pt-28 md:px-10 md:pb-16 md:pt-36">
+        <section className="mx-auto max-w-7xl px-6 pb-10 pt-28 md:px-10 md:pb-12 md:pt-32">
           <div className="flex items-center justify-between border-t border-zinc-900 pt-4">
             <span className="text-xs font-semibold uppercase tracking-widest">
               Portfolio
@@ -53,7 +53,7 @@ export default function Portfolio() {
             </span>
           </div>
 
-          <div className="mt-12 flex flex-col gap-8 md:mt-16 md:flex-row md:items-end md:justify-between">
+          <div className="mt-10 flex flex-col gap-6 md:mt-12 md:flex-row md:items-end md:justify-between">
             <div>
               <motion.p
                 initial={{ opacity: 0, y: 12 }}
@@ -67,7 +67,7 @@ export default function Portfolio() {
                 initial={{ opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.65, delay: 0.1 }}
-                className="mt-3 text-[clamp(2.75rem,7vw,5.5rem)] font-semibold leading-[0.95] tracking-tight"
+                className="mt-2 text-[clamp(1.75rem,3.5vw,2.5rem)] font-semibold leading-tight tracking-tight"
               >
                 Kanae Tokitou
               </motion.h1>
