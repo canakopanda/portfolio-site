@@ -14,6 +14,10 @@ export type Work = {
   tools: string[];
   images?: string[];
   video?: string;
+  /** 一覧のサムネイル用の短い動画（無ければ video を使う） */
+  thumbVideo?: string;
+  /** 動画の読み込み前に表示する画像 */
+  poster?: string;
   hideYear?: boolean;
   subImages?: { label: string; src?: string; video?: string }[];
 };
@@ -151,6 +155,8 @@ export const works: Work[] = [
       "ブライダル映像では感動体験を作り出すことへの責任と達成感を強く感じ、お客様の笑顔を見るたびに大きなやりがいを感じていました。",
     tools: ["Premiere Pro", "After Effects", "Photoshop", "EDIUS"],
     video: "/works/driver.mp4",
+    thumbVideo: "/works/driver-thumb.mp4",
+    poster: "/works/driver-poster.jpg",
     hideYear: true,
     subImages: [
       { label: "イラスト、動画制作", src: "/works/itouunsousama.png" },

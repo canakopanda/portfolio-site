@@ -117,7 +117,8 @@ export default function Portfolio() {
                   >
                     {work.video ? (
                       <video
-                        src={work.video}
+                        src={work.thumbVideo ?? work.video}
+                        poster={work.poster}
                         className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                         autoPlay
                         muted
