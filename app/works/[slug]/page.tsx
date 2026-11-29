@@ -81,6 +81,7 @@ export default async function WorkDetailPage({
             {work.video ? (
               <video
                 src={work.video}
+                poster={work.poster}
                 className="h-full w-full object-cover"
                 autoPlay
                 muted
