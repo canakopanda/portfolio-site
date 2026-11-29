@@ -43,98 +43,55 @@ export default function Portfolio() {
       <Navigation />
       <main className="min-h-screen overflow-x-hidden">
         {/* ── Hero ── */}
-        <section className="mx-auto grid max-w-7xl px-6 pb-16 pt-28 md:px-10 lg:min-h-[80vh] lg:grid-cols-[1fr_1.15fr] lg:gap-12 lg:items-center">
-          <div className="flex flex-col justify-between lg:min-h-[68vh]">
-            <div className="flex items-center justify-between border-t border-zinc-900 pt-4">
-              <span className="text-xs font-semibold uppercase tracking-widest">
-                Kanae Tokitou
-              </span>
-              <span className="text-xs uppercase tracking-widest text-zinc-400">
-                Designer Portfolio
-              </span>
-            </div>
+        <section className="mx-auto max-w-7xl px-6 pb-12 pt-28 md:px-10 md:pb-16 md:pt-36">
+          <div className="flex items-center justify-between border-t border-zinc-900 pt-4">
+            <span className="text-xs font-semibold uppercase tracking-widest">
+              Portfolio
+            </span>
+            <span className="text-xs uppercase tracking-widest text-zinc-400">
+              Web / Graphic / Movie
+            </span>
+          </div>
 
-            <div className="py-12 lg:py-0">
-              <motion.div
+          <div className="mt-12 flex flex-col gap-8 md:mt-16 md:flex-row md:items-end md:justify-between">
+            <div>
+              <motion.p
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5 }}
-                className="mb-6 inline-flex items-center gap-2 rounded-full bg-lime-400 px-4 py-2 text-xs font-bold uppercase tracking-widest"
+                className="text-sm text-zinc-500"
               >
                 Designer
-              </motion.div>
+              </motion.p>
               <motion.h1
                 initial={{ opacity: 0, y: 24 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.65, delay: 0.1 }}
-                className="text-[clamp(3.5rem,9vw,7rem)] font-semibold leading-[0.9] tracking-tight"
+                className="mt-3 text-[clamp(2.75rem,7vw,5.5rem)] font-semibold leading-[0.95] tracking-tight"
               >
-                Clear,
-                <br />
-                <span className="text-zinc-300">Useful,</span>
-                <br />
-                Beautiful.
+                Kanae Tokitou
               </motion.h1>
             </div>
 
-            <motion.p
+            <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              transition={{ duration: 0.6, delay: 0.35 }}
-              className="max-w-xs pb-4 text-sm leading-7 text-zinc-500"
+              transition={{ duration: 0.6, delay: 0.3 }}
+              className="md:max-w-xs"
             >
-              分かりやすさと美しさの両立を大切に、Web・グラフィック・販促物まで幅広く制作してきました。
-            </motion.p>
-            <motion.a
-              href="#works"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: 0.6, delay: 0.45 }}
-              className="mt-4 inline-flex w-fit items-center gap-2 rounded-full bg-zinc-950 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-lime-400 hover:text-zinc-950"
-            >
-              作品を見る
-              <ArrowDown size={16} />
-            </motion.a>
-          </div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.18 }}
-          >
-            <div className="rounded-[2rem] bg-white p-8 shadow-sm md:p-12">
-              <div className="mb-8 flex items-start justify-between">
-                <div>
-                  <p className="text-xs uppercase tracking-widest text-zinc-400">
-                    Designer
-                  </p>
-                  <p className="mt-1 font-semibold">Kanae Tokitou</p>
-                </div>
-              </div>
-
-              <p className="mb-8 text-2xl font-semibold leading-relaxed md:text-[1.75rem]">
-                情報を整理し、迷わず理解できるデザインへ。
+              <p className="text-sm leading-7 text-zinc-500">
+                Web・グラフィック・販促物・映像の制作をしてきました。これまでの制作物の一部をまとめています。
               </p>
-
-              <div className="grid grid-cols-3 gap-4 border-t border-zinc-100 pt-8">
-                {(
-                  [
-                    ["01", "Visual", "印象に残る見た目づくり"],
-                    ["02", "Design", "目的に沿った情報設計"],
-                    ["03", "Direction", "制作を進める調整力"],
-                  ] as [string, string, string][]
-                ).map(([num, title, text]) => (
-                  <div key={num}>
-                    <p className="text-3xl font-semibold text-lime-500">{num}</p>
-                    <p className="mt-3 text-sm font-bold">{title}</p>
-                    <p className="mt-2 text-xs leading-5 text-zinc-400">{text}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </motion.div>
+              <a
+                href="#works"
+                className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-zinc-950 underline-offset-4 hover:underline"
+              >
+                作品を見る
+                <ArrowDown size={16} />
+              </a>
+            </motion.div>
+          </div>
         </section>
-
         {/* ── Works ── */}
         <section id="works" className="mx-auto max-w-7xl scroll-mt-20 px-6 pb-28 pt-8 md:px-10">
           <SectionTitle label="Works" title="制作実績" />
@@ -234,49 +191,9 @@ export default function Portfolio() {
           </div>
         </section>
 
-        {/* ── Philosophy ── */}
-        <section className="mx-auto max-w-7xl px-6 py-20 md:px-10">
-          <SectionTitle label="Philosophy" title="伝わる形に、整える。" />
-          <div className="grid gap-5 md:grid-cols-3">
-            {(
-              [
-                [
-                  "01",
-                  "見やすくする",
-                  "情報の優先順位を整理し、自然に目線が流れるレイアウトを設計します。",
-                ],
-                [
-                  "02",
-                  "らしさをつくる",
-                  "色・余白・写真・文字のトーンを整え、ブランドやサービスの印象を伝えます。",
-                ],
-                [
-                  "03",
-                  "使いやすくする",
-                  "見る人・使う人の行動を考え、目的に届きやすいデザインへ落とし込みます。",
-                ],
-              ] as [string, string, string][]
-            ).map(([num, title, text], i) => (
-              <motion.div
-                key={num}
-                variants={fadeUp}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true, margin: "-40px" }}
-                transition={{ delay: i * 0.08 }}
-                className="rounded-[2rem] bg-white p-8 shadow-sm"
-              >
-                <p className="text-5xl font-semibold text-lime-400">{num}</p>
-                <h3 className="mt-10 text-xl font-bold">{title}</h3>
-                <p className="mt-4 text-sm leading-7 text-zinc-500">{text}</p>
-              </motion.div>
-            ))}
-          </div>
-        </section>
-
         {/* ── Skills ── */}
         <section id="skills" className="mx-auto max-w-7xl px-6 py-28 md:px-10">
-          <SectionTitle label="Skills" title="制作を支えるスキル" />
+          <SectionTitle label="Skills" title="スキル・使用ツール" />
           <div className="rounded-[2rem] bg-zinc-950 p-8 md:p-12">
             <div className="grid gap-10 sm:grid-cols-2 md:grid-cols-4">
               {skillGroups.map((group) => (
